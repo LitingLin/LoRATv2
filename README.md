@@ -5,7 +5,6 @@
 
 [code](https://github.com/LitingLin/LoRAT)
 
-![Alt text](https://raw.githubusercontent.com/LitingLin/LoRATv2/7f104fe262555e3b29ba3d0bc7fbda2a0c366713/poster.svg)
 <img src="https://raw.githubusercontent.com/LitingLin/LoRATv2/7f104fe262555e3b29ba3d0bc7fbda2a0c366713/poster.svg">
 
 Model weights and READMEs are coming soon.
