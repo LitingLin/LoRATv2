@@ -7,4 +7,4 @@
 
 <img src="https://raw.githubusercontent.com/LitingLin/LoRATv2/7f104fe262555e3b29ba3d0bc7fbda2a0c366713/poster.svg">
 
-Model weights and READMEs are coming soon.
+[Model weight](https://drive.google.com/drive/folders/1w9y1CTFsiGOaaxISySDd0uTvROj11z5h?usp=drive_link).
