@@ -155,3 +155,13 @@ then the stage 2 file.
 - Other test sets, e.g. LaSOT_ext and TrackingNet, have their own evaluation mixins in `config/_mixin`
   (`eval_lasotext`, `eval_trackingnet`, `eval_all_datasets`); see the LoRAT README for these datasets and the
   TrackingNet evaluation server.
+
+## Citation
+```bibtex
+@inproceedings{loratv2,
+  title={Lo{RAT}v2: Enabling Low-Cost Temporal Modeling in One-Stream Trackers},
+  author={Lin, Liting and Fan, Heng and Zhang, Zhipeng and Huang, Yuqing and Wang, Yaowei and Xu, Yong and Ling, Haibin},
+  booktitle={NeurIPS},
+  year={2025}
+}
+```
